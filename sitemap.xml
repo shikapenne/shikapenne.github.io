@@ -1,29 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://shikapenne.github.io/</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://shikapenne.github.io/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://shikapenne.github.io/privacy.html</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/1/</loc><lastmod>2026-10-16</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/2/</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/3/</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/4/</loc><lastmod>2026-09-25</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/8/</loc><lastmod>2026-09-11</lastmod></url>
-  <url><loc>https://shikapenne.github.io/film/10/</loc><lastmod>2026-10-01</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/12/</loc><lastmod>2026-07-24</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/22/</loc><lastmod>2026-06-12</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/25/</loc><lastmod>2026-07-31</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/216/</loc><lastmod>2026-11-03</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/256/</loc><lastmod>2026-11-06</lastmod></url>
-  <url><loc>https://shikapenne.github.io/film/386/</loc><lastmod>2026-11-13</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/390/</loc><lastmod>2026-06-05</lastmod></url>
-  <url><loc>https://shikapenne.github.io/film/434/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://shikapenne.github.io/film/441/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/469/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/475/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/480/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/481/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/495/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/548/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://shikapenne.github.io/film/552/</loc><lastmod>2026-08-21</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/553/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/554/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/555/</loc><lastmod>2026-12-04</lastmod></url>
@@ -47,4 +42,10 @@
   <url><loc>https://shikapenne.github.io/film/688/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/689/</loc><lastmod>2026-12-25</lastmod></url>
   <url><loc>https://shikapenne.github.io/film/690/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://shikapenne.github.io/film/696/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://shikapenne.github.io/film/703/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://shikapenne.github.io/film/708/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://shikapenne.github.io/film/711/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://shikapenne.github.io/film/713/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://shikapenne.github.io/film/719/</loc><lastmod>2027-01-01</lastmod></url>
 </urlset>
